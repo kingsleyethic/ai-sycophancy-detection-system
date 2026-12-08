@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.vite/
+.netlify/
+.env
+.env.*
+!.env.example

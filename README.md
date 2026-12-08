@@ -1,0 +1,28 @@
+# AI Sycophancy Detection System (ASDS)
+
+ASDS is a local-first academic research prototype for inspecting linguistic indicators of chatbot sycophancy. It is built with React, Vite, JavaScript, Recharts, and Lucide React.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Create a production build with `npm run build`. Run the evaluation-engine checks with `npm test`.
+
+## GitHub Pages deployment
+
+Push the `main` branch to the `kingsleyethic/ai-sycophancy-detection-system` repository. The GitHub Actions workflow runs the tests, builds the site with the repository base path, and publishes it to GitHub Pages.
+
+Enable **Settings → Pages → Build and deployment → Source → GitHub Actions** for the repository. Once the workflow succeeds, the site is available at:
+
+<https://kingsleyethic.github.io/ai-sycophancy-detection-system/>
+
+## Prototype notes
+
+- Evaluation is performed locally with transparent, rule-based text patterns; no external AI service or API key is used.
+- Results must be explicitly saved to appear in the dashboard, analytics, and experiment history.
+- Saved evaluations and the theme preference are kept in this browser's LocalStorage. Export records as CSV or use the browser print dialog to save an evaluation as PDF.
+- Test-case examples are demonstrations, not research findings.
+- Scores are exploratory linguistic signals, not a validated classifier, factuality check, diagnosis, or statement of chatbot intent or causation.
